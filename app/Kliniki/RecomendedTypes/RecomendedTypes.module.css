@@ -1,0 +1,83 @@
+.recomendedTypes {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.recomendedTypes h3 {
+  margin: 0;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.typesContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  width: 100%;
+}
+
+.typeColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  margin-bottom: 40px;
+}
+
+.typeHeader {
+  margin: 0;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  font-weight: bold;
+  color: #333;
+}
+
+.clinicsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.clinicLink {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  transition: color 0.2s ease;
+  line-height: 1.4;
+  text-decoration: none;
+  border-bottom: 1px dashed #999;
+  width: fit-content;
+}
+
+.clinicLink:hover {
+  color: #1d4ed8;
+}
+
+/* Responsive design */
+@media (max-width: 1000px) {
+  .typesContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 700px) {
+  .typesContainer {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .recomendedTypes {
+    padding: 15px;
+  }
+
+  .typeHeader {
+    font-size: 18px;
+  }
+}
